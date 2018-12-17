@@ -17,8 +17,7 @@
 
 
 ## Tests
-0.- Probamos en desarrollo.
-1.- Probamos en test
-2.- Probamos en pre
-3.- Pasamos a pro 
-
+0.- Probamos en desarrollo.  
+1.- Probamos en test  
+2.- Probamos en pre  
+3.- Pasamos a pro  
