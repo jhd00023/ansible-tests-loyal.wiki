@@ -15,6 +15,10 @@
 4.- Comentarios con dos "#" y un espacio.  
 5.- Booleanos siempre en string "True" or "False"  
 
+## Workflow
+1.- Mirar en:  https://guides.github.com/introduction/flow/
+2.- Los viernes no se permiten commits de producción.
+
 
 ## Tests
 0.- Probamos en desarrollo.  
